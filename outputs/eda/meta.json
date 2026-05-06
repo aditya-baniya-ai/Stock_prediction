@@ -1,0 +1,9 @@
+{
+  "target_col": "target",
+  "n_train": 440402,
+  "n_test": 53276,
+  "n_features": 29,
+  "n_numeric": 28,
+  "class_0_count": 218775,
+  "class_1_count": 221627
+}

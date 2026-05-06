@@ -1,0 +1,37 @@
+[
+  {
+    "Model": "Soft Voting",
+    "Mean AUC": 0.5365696277388085,
+    "Std AUC": 0.0
+  },
+  {
+    "Model": "XGBoost (tuned)",
+    "Mean AUC": 0.5357049304632155,
+    "Std AUC": 0.0014074647598753798
+  },
+  {
+    "Model": "Stacking",
+    "Mean AUC": 0.5356021533257314,
+    "Std AUC": 0.0
+  },
+  {
+    "Model": "LightGBM (tuned)",
+    "Mean AUC": 0.5353161007395386,
+    "Std AUC": 0.0019222042575699114
+  },
+  {
+    "Model": "Random Forest",
+    "Mean AUC": 0.5317797877602739,
+    "Std AUC": 0.0004839922111072599
+  },
+  {
+    "Model": "Logistic Regression",
+    "Mean AUC": 0.5206789426570928,
+    "Std AUC": 0.0008528292556158772
+  },
+  {
+    "Model": "Decision Tree",
+    "Mean AUC": 0.5201857853308308,
+    "Std AUC": 0.0011494248417488646
+  }
+]

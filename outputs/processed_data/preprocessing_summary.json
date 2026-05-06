@@ -1,0 +1,13 @@
+{
+  "original_features": 28,
+  "after_variance": 22,
+  "after_corr_filter": 17,
+  "final_features": 17,
+  "train_samples": 440402,
+  "test_samples": 53276,
+  "class_0": 218775,
+  "class_1": 221627,
+  "imbalance_ratio": 1.013,
+  "scaler": "RobustScaler",
+  "imputer": "SimpleImputer(median)"
+}

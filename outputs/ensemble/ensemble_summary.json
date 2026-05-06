@@ -1,0 +1,7 @@
+{
+  "best_model": "Soft Voting",
+  "oof_auc": 0.536542666288596,
+  "soft_voting_auc": 0.5365696277388085,
+  "stacking_auc": 0.5356021533257314,
+  "submission_file": "outputs/submission/submission.csv"
+}

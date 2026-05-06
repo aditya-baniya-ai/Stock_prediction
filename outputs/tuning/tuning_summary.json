@@ -1,0 +1,36 @@
+{
+  "lgb_best_auc": 0.5353161007395386,
+  "lgb_best_params": {
+    "n_estimators": 732,
+    "max_depth": 9,
+    "num_leaves": 214,
+    "learning_rate": 0.009953578857230177,
+    "subsample": 0.7828149236500788,
+    "colsample_bytree": 0.8183601005544444,
+    "min_child_samples": 33,
+    "reg_alpha": 2.102437656543159e-07,
+    "reg_lambda": 1.0772604104914316e-05,
+    "class_weight": "balanced",
+    "metric": "auc",
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbose": -1
+  },
+  "xgb_best_auc": 0.5357049304632155,
+  "xgb_best_params": {
+    "n_estimators": 600,
+    "max_depth": 8,
+    "learning_rate": 0.01514565394904926,
+    "subsample": 0.5749108649249307,
+    "colsample_bytree": 0.8647057871778737,
+    "min_child_weight": 10,
+    "gamma": 3.1656732788500815e-05,
+    "reg_alpha": 0.0005082804457390653,
+    "reg_lambda": 0.0018735042029313588,
+    "scale_pos_weight": 0.9871315318079475,
+    "eval_metric": "auc",
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": -1
+  }
+}

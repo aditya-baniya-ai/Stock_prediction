@@ -1,0 +1,19 @@
+# Dataset and Zip files
+data/
+*.zip
+
+# Processed numpy arrays (these are too large for GitHub)
+outputs/processed_data/*.npy
+outputs/**/*.npy
+*.npy
+
+# Saved ML Models (can be large binary files)
+outputs/**/*.pkl
+*.pkl
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
